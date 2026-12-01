@@ -176,7 +176,7 @@
 {
         "device_id": "757cdbf41e1f79b6",
         "key": "R27",
-        "expirydate": "30-11-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
@@ -1191,7 +1191,7 @@
 {
         "device_id": "e09c86eb05d4322b",
         "key": "D179",
-        "expirydate": "30-11-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
@@ -1201,9 +1201,9 @@
         "Allowoffline": false
     },
 {
-        "device_id": "25bb3b26a3bab881",
+        "device_id": "7b5c187b51429f13",
         "key": "D181",
-        "expirydate": "04-11-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
