@@ -955,15 +955,15 @@
         "Allowoffline": false
     },
 {
-        "device_id": "e02fc27837a88909",
+        "device_id": "daa2e3528f65215d",
         "key": "R153",
-        "expirydate": "30-11-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
         "device_id": "14c4e1939dc5cf6c",
         "key": "R154",
-        "expirydate": "30-11-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
@@ -1467,7 +1467,7 @@
 {
         "device_id": "18960b3ada3b4327",
         "key": "D224",
-        "expirydate": "05-12-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
@@ -2091,7 +2091,7 @@
 {
         "device_id": "5fad34192e0f11ff",
         "key": "D331",
-        "expirydate": "30-11-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
@@ -4635,7 +4635,7 @@
 {
         "device_id": "bdc051161dfe2d40",
         "key": "d646",
-        "expirydate": "04-12-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
@@ -4966,6 +4966,18 @@
         "device_id": "b381a718a80bba03",
         "key": "d702",
         "expirydate": "17-12-2026",
+        "Allowoffline": false
+    },
+{
+        "device_id": "ba326612528c29a3",
+        "key": "d703",
+        "expirydate": "30-12-2026",
+        "Allowoffline": false
+    },
+{
+        "device_id": "3cb564acafe998f7",
+        "key": "d704",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     }
 ]
